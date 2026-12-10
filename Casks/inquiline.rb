@@ -1,6 +1,6 @@
 cask "inquiline" do
-  version "0.12.1"
-  sha256 "7fb8772e6f466fd5105e9fb58587feccd062ef474c1fca05e8a919a673489e6d"
+  version "0.13.0"
+  sha256 "c6f9dd5618cc49ad1ec0adfbf2a784cdd068f4485550f19219b57c59d9923f95"
 
   url "https://github.com/inquiline-app/inquiline/releases/download/v#{version}/Inquiline-#{version}-arm64.dmg"
   name "Inquiline"
