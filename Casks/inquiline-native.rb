@@ -1,6 +1,6 @@
 cask "inquiline-native" do
-  version "1.1"
-  sha256 "e266700539a19aef31ef2f8f179f08ade8c877a01e1e9e14b8e84067f614e0b7"
+  version "1.2"
+  sha256 "8fc5a16cba63cd2205623eeeba1e5781b0b9b8ca1866bf296373b1ab685f2eae"
 
   url "https://github.com/inquiline-app/inquiline-native/releases/download/v#{version}/Inquiline-Native-#{version}-arm64.dmg"
   name "Inquiline Native"
